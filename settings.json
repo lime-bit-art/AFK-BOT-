@@ -3,7 +3,7 @@
   "bot-account": {
     "username": "AFKBOT",
     "password": "",
-    "type": "online"
+    "type": "offline"
   },
   "server": {
     "ip": "UNAMACRAFT.aternos.me",
