@@ -13,9 +13,9 @@
   },
   "position": {
     "enabled": true,
-    "x": -5,
+    "x": 3.500,
     "y": 64,
-    "z": -4
+    "z": -3.500
   },
   "utils": {
     "auto-auth": {
