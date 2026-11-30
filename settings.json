@@ -8,14 +8,14 @@
   "server": {
     "ip": "UNAMACRAFT.aternos.me",
     "port": 47035,
-    "version": "",
+    "version": "26.3",
     "try-creative": false
   },
   "position": {
     "enabled": true,
-    "x": 3.500,
+    "x": -6.500,
     "y": 64,
-    "z": -3.500
+    "z": -1.500
   },
   "utils": {
     "auto-auth": {
